@@ -1,0 +1,92 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <style>
+          body{
+               font-family: Arial,Helvetica, sans-serif;
+               background-color: #ede9fe;
+               padding: 40px;
+        }
+        #container {
+            background-color: #f5f3ff;
+            max-width: 600px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 14px;
+        }
+        h1,#skills,#about,#actions ,#hidden{
+            text-align: center;
+        }
+        b, .skill {
+            color: #6d28d9;
+        }
+        .skill {
+           background-color:white;
+           display: inline-block;
+            padding: 8px 14px;
+            border-radius: 20px;
+            margin: 5px;
+            font-weight: bold;
+        }
+        button {
+            background-color: #6d28d9;
+            color: white;
+            border: 0;
+            padding: 12px 18px;
+            margin: 20px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        #hidden {
+            display: none;
+            background-color: white;
+            border-radius: 8px;
+            padding: 16px;
+        }
+    </style>
+    <div id="container">
+        <h1>Yash</h1>
+        <p id="about">Hi, I am learning <b>MERN Stack</b> development </p>
+        <div id="skills">
+                <p class="skill">HTML</p>
+                <p class="skill">CSS</p>
+                <p class="skill">JavaScript</p>
+        </div>
+        <div id="actions">
+          <button onclick="showabout()">About Me</button>
+          <button onclick="showcertificates()">Certificates</button>
+          <button onclick="showcontact()">Contact Me</button>
+          <button onclick="showprojects()">Projects</button>
+        </div>
+        <div id="hidden"></div>
+    </div>
+    <script>
+     let box = document.getElementById("hidden");
+     function showabout()
+     {
+          box.style.display = "block";
+          box.innerText = "I am learning Computer Engineering"
+     }
+      function showcertificates()
+     {
+          box.style.display = "block";
+          box.innerText = "Java Full Stack Developer"
+     }
+      function showcontact()
+     {
+          box.style.display = "block";
+          box.innerText = "yashjoshi@gmail.com"
+     }
+      function showprojects()
+     {
+          box.style.display = "block";
+          box.innerText = "VBS"
+     }
+    </script>
+</body>
+</html>
